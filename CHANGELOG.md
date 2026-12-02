@@ -35,12 +35,12 @@ security and published as a container image.
 
 - Container images for `linux/amd64` and `linux/arm64` on Docker Hub
   (`mertturkoglu/local-llm-gateway`) and GitHub Container Registry
-  (`ghcr.io/tw4/local-llm-gateway`).
+  (`ghcr.io/mert-turkoglu/local-llm-gateway`).
 - Documentation: a [configuration reference](https://github.com/mert-turkoglu/local-llm-gateway/blob/main/docs/configuration.md) and
   [guides](https://github.com/mert-turkoglu/local-llm-gateway/blob/main/docs/integrations.md) for curl, the OpenAI SDKs, LangChain, Continue, Open WebUI
   and n8n ([#21](https://github.com/mert-turkoglu/local-llm-gateway/issues/21)).
 - Releases: a `v*` tag publishes a multi-arch container image (`linux/amd64`, `linux/arm64`)
-  to `ghcr.io/tw4/local-llm-gateway`, with an SBOM and build provenance, and a GitHub
+  to `ghcr.io/mert-turkoglu/local-llm-gateway`, with an SBOM and build provenance, and a GitHub
   release with these notes ([#22](https://github.com/mert-turkoglu/local-llm-gateway/issues/22)).
 - `npm run verify`: every local check before a release in one command (lint, typecheck,
   tests, build, production `npm audit`, OpenAI SDK smoke test with Node and Python).
