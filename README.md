@@ -69,7 +69,7 @@ docker run -d --name llm-gateway -p 8080:8080 --read-only \
 From a container, Ollama on the same machine is `http://host.docker.internal:11434` (on Linux,
 add `--add-host=host.docker.internal:host-gateway`). The image is on
 [Docker Hub](https://hub.docker.com/r/mertturkoglu/local-llm-gateway) and
-`ghcr.io/tw4/local-llm-gateway`, for `linux/amd64` and `linux/arm64`. Without Docker:
+`ghcr.io/mert-turkoglu/local-llm-gateway`, for `linux/amd64` and `linux/arm64`. Without Docker:
 `npm install && npm run build && npm start` (Node.js 22.19+).
 
 ## Point any OpenAI client at it
