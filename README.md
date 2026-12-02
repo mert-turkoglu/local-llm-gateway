@@ -44,7 +44,7 @@ It does **not** run models, call cloud providers or ship a UI. It is one Node.js
 With Docker, Ollama and two small models included:
 
 ```bash
-git clone https://github.com/tw4/local-llm-gateway && cd local-llm-gateway
+git clone https://github.com/mert-turkoglu/local-llm-gateway && cd local-llm-gateway
 echo "GATEWAY_API_KEY=$(openssl rand -hex 32)" > .env
 docker compose up -d          # first start pulls qwen3:0.6b and all-minilm
 

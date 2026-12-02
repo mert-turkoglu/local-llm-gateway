@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please **do not open a public issue**. Report it privately through
-[GitHub's private vulnerability reporting](https://github.com/tw4/local-llm-gateway/security/advisories/new)
+[GitHub's private vulnerability reporting](https://github.com/mert-turkoglu/local-llm-gateway/security/advisories/new)
 with the version or commit, your configuration (keys removed) and the steps to reproduce.
 You should get an answer within a week. Fixes are released as soon as they are ready and
 credited in the changelog unless you prefer otherwise.
@@ -62,7 +62,7 @@ What it does **not** do:
 
 ## Security review (v1.0)
 
-A review of the code before 1.0 ([#20](https://github.com/tw4/local-llm-gateway/issues/20)) covered
+A review of the code before 1.0 ([#20](https://github.com/mert-turkoglu/local-llm-gateway/issues/20)) covered
 authentication, header handling, request limits, upstream URL handling and dependencies.
 Every finding has a regression test in [`test/security.test.ts`](test/security.test.ts).
 

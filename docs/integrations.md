@@ -211,5 +211,5 @@ If n8n runs in Docker and the gateway on the host, use `http://host.docker.inter
 
 ---
 
-Something missing or not working with your tool? [Open an issue](https://github.com/tw4/local-llm-gateway/issues):
+Something missing or not working with your tool? [Open an issue](https://github.com/mert-turkoglu/local-llm-gateway/issues):
 the gateway aims to work with every OpenAI client unchanged.

@@ -44,5 +44,5 @@ docker buildx build --platform linux/amd64,linux/arm64 --provenance=mode=max --s
 A tag with a suffix (`v1.1.0-rc.1`) is published as a pre-release and does not move `latest`.
 
 After the first release, check that the package at
-<https://github.com/tw4/local-llm-gateway/pkgs/container/local-llm-gateway> is **public**
+<https://github.com/mert-turkoglu/local-llm-gateway/pkgs/container/local-llm-gateway> is **public**
 (Package settings → Change visibility), so `docker pull` works without logging in.

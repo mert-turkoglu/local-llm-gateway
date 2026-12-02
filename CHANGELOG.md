@@ -16,10 +16,10 @@ their changes are listed below for reference and ship in the first release.
 
 - The container image runs on Node.js 26 (the active LTS line) instead of 22. The gateway
   itself still supports Node.js 22.19 and later
-  ([#45](https://github.com/tw4/local-llm-gateway/pull/45)).
+  ([#45](https://github.com/mert-turkoglu/local-llm-gateway/pull/45)).
 - Dependabot waits two weeks before proposing any new release, now for GitHub Actions and the
   base image too, and no longer proposes major `@types/node` updates, which follow the oldest
-  supported Node.js ([#49](https://github.com/tw4/local-llm-gateway/pull/49)).
+  supported Node.js ([#49](https://github.com/mert-turkoglu/local-llm-gateway/pull/49)).
 
 ### Fixed
 
@@ -36,16 +36,16 @@ security and published as a container image.
 - Container images for `linux/amd64` and `linux/arm64` on Docker Hub
   (`mertturkoglu/local-llm-gateway`) and GitHub Container Registry
   (`ghcr.io/tw4/local-llm-gateway`).
-- Documentation: a [configuration reference](https://github.com/tw4/local-llm-gateway/blob/main/docs/configuration.md) and
-  [guides](https://github.com/tw4/local-llm-gateway/blob/main/docs/integrations.md) for curl, the OpenAI SDKs, LangChain, Continue, Open WebUI
-  and n8n ([#21](https://github.com/tw4/local-llm-gateway/issues/21)).
+- Documentation: a [configuration reference](https://github.com/mert-turkoglu/local-llm-gateway/blob/main/docs/configuration.md) and
+  [guides](https://github.com/mert-turkoglu/local-llm-gateway/blob/main/docs/integrations.md) for curl, the OpenAI SDKs, LangChain, Continue, Open WebUI
+  and n8n ([#21](https://github.com/mert-turkoglu/local-llm-gateway/issues/21)).
 - Releases: a `v*` tag publishes a multi-arch container image (`linux/amd64`, `linux/arm64`)
   to `ghcr.io/tw4/local-llm-gateway`, with an SBOM and build provenance, and a GitHub
-  release with these notes ([#22](https://github.com/tw4/local-llm-gateway/issues/22)).
+  release with these notes ([#22](https://github.com/mert-turkoglu/local-llm-gateway/issues/22)).
 - `npm run verify`: every local check before a release in one command (lint, typecheck,
   tests, build, production `npm audit`, OpenAI SDK smoke test with Node and Python).
 - `server.requestTimeoutMs` (30 s): a client that takes longer to send its request gets
-  408 ([#20](https://github.com/tw4/local-llm-gateway/issues/20)).
+  408 ([#20](https://github.com/mert-turkoglu/local-llm-gateway/issues/20)).
 - Startup warnings for API keys shorter than 24 characters and for `/metrics` without a
   token on a public interface.
 - `SECURITY.md`: how to report a vulnerability, the threat model and a hardening checklist.
@@ -110,6 +110,6 @@ An OpenAI client pointed at the gateway can chat with a local Ollama model.
 - `Dockerfile` and `docker-compose.yml` with Ollama (#30).
 - SDK smoke test with the official Node and Python clients (#31).
 
-[Unreleased]: https://github.com/tw4/local-llm-gateway/compare/v1.0.1...main
-[1.0.1]: https://github.com/tw4/local-llm-gateway/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/tw4/local-llm-gateway/releases/tag/v1.0.0
+[Unreleased]: https://github.com/mert-turkoglu/local-llm-gateway/compare/v1.0.1...main
+[1.0.1]: https://github.com/mert-turkoglu/local-llm-gateway/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/mert-turkoglu/local-llm-gateway/releases/tag/v1.0.0
