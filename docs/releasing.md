@@ -27,7 +27,7 @@ The workflow then:
 - checks that the tag equals the `package.json` version and that `CHANGELOG.md` has notes for it
   (`node scripts/release-notes.ts X.Y.Z` shows them locally);
 - builds the image for `linux/amd64` and `linux/arm64` and pushes
-  `ghcr.io/tw4/local-llm-gateway:X.Y.Z`, `:X.Y`, `:X` (from 1.0 on) and `:latest`, with an SBOM
+  `ghcr.io/mert-turkoglu/local-llm-gateway:X.Y.Z`, `:X.Y`, `:X` (from 1.0 on) and `:latest`, with an SBOM
   and build provenance attached;
 - creates the GitHub release with the changelog section as its notes.
 
